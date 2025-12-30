@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: Code Challenge
+
+  datasource:
+    url: jdbc:h2:mem:my-db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: sa
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+carrier:
+  rules:
+    TELSTRA: http://telstra.mock/send
+    OPTUS: http://optus.mock/send
+    SPARK: http://spark.mock/send
+    GLOBAL: http://global.mock/send
+
